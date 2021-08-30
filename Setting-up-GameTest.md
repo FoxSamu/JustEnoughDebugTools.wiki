@@ -1,4 +1,4 @@
-GameTest is a framework integrated in Minecraft for in-game automated testing. JEDT provides an easy API to use the framework.
+GameTest is a framework integrated in Minecraft for in-game automated testing. JEDT provides an easy API to use the framework. Make sure you use JEDT 0.3.2 or higher.
 
 
 # Setting up
